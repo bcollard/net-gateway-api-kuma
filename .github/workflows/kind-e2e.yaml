@@ -26,7 +26,7 @@ jobs:
     steps:
 
     - name: Set up Go 1.21.x
-      uses: actions/setup-go@v5
+      uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
       with:
         go-version: 1.21.x
 
@@ -38,7 +38,7 @@ jobs:
         k8s-version: ${{ matrix.k8s-version }}
         kind-worker-count: 3
 
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
     - name: test
       run: |
         ./test/e2e-tests.sh \
