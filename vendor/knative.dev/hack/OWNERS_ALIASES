@@ -2,102 +2,56 @@
 # Do not modify this file, instead modify peribolos/knative.yaml
 
 aliases:
-  client-reviewers:
-  - itsmurugappan
+  client-reviewers: []
   client-wg-leads:
   - dsimansk
-  - navidshaikh
-  - rhuss
   client-writers:
   - dsimansk
-  - maximilien
-  - navidshaikh
-  - rhuss
-  - vyasgun
-  conformance-task-force-leads:
-  - salaboy
-  conformance-writers:
-  - salaboy
   docs-reviewers:
-  - nainaz
-  - nak3
-  - pmbanugo
-  - retocode
   - skonto
-  - snneji
-  docs-wg-leads:
-  - snneji
   docs-writers:
-  - csantanapr
-  - nak3
-  - retocode
   - skonto
-  - snneji
   eventing-reviewers:
   - Leo6Leo
-  - aslom
   - cali0707
   - creydr
-  eventing-triage:
-  - lberk
   eventing-wg-leads:
-  - pierDipi
+  - creydr
   eventing-writers:
+  - Leo6Leo
   - aliok
   - cali0707
   - creydr
-  - lberk
-  - lionelvillard
   - matzew
-  - odacremolbap
-  - pierDipi
   func-reviewers:
   - jrangelramos
-  - nainaz
   func-writers:
   - gauron99
   - jrangelramos
-  - lance
   - lkingland
   - matejvasek
-  - salaboy
+  - matzew
   functions-wg-leads:
   - lkingland
-  - salaboy
   knative-admin:
-  - Cali0707
-  - Leo6Leo
-  - ReToCode
   - aliok
-  - creydr
-  - davidhadas
+  - arsenetar
+  - cardil
   - dprotaso
   - dsimansk
   - evankanderson
+  - gauron99
   - knative-automation
   - knative-prow-releaser-robot
   - knative-prow-robot
   - knative-prow-updater-robot
   - knative-test-reporter-robot
-  - krsna-m
-  - mchmarny
-  - nainaz
-  - pierDipi
-  - psschwei
-  - puerco
-  - salaboy
-  - skonto
-  - smoser-ibm
+  - matzew
   - upodroid
-  - xtreme-sameer-vohra
   knative-release-leads:
-  - Cali0707
-  - Leo6Leo
-  - ReToCode
-  - creydr
+  - dprotaso
   - dsimansk
-  - pierDipi
-  - skonto
+  - gauron99
   knative-robots:
   - knative-automation
   - knative-prow-releaser-robot
@@ -107,27 +61,25 @@ aliases:
   operations-reviewers:
   - aliok
   - houshengbo
+  - kahirokunn
   - matzew
-  - maximilien
   operations-wg-leads:
   - houshengbo
   operations-writers:
   - aliok
   - houshengbo
+  - kahirokunn
   - matzew
-  - maximilien
   productivity-leads:
-  - krsna-m
+  - cardil
   - upodroid
   productivity-reviewers:
   - evankanderson
-  - mgencur
   productivity-wg-leads:
-  - krsna-m
+  - cardil
   - upodroid
   productivity-writers:
   - cardil
-  - krsna-m
   - upodroid
   security-wg-leads:
   - davidhadas
@@ -136,48 +88,28 @@ aliases:
   - davidhadas
   - evankanderson
   serving-approvers:
-  - nak3
-  - psschwei
+  - dsimansk
   - skonto
   serving-reviewers:
-  - KauzClay
-  - krsna-m
-  - retocode
-  - skonto
-  serving-triage:
-  - KauzClay
-  - retocode
   - skonto
   serving-wg-leads:
   - dprotaso
   serving-writers:
   - dprotaso
-  - nak3
-  - psschwei
+  - dsimansk
   - skonto
   steering-committee:
   - aliok
-  - evankanderson
-  - nainaz
-  - puerco
-  - salaboy
-  technical-oversight-committee:
-  - davidhadas
+  - arsenetar
   - dprotaso
-  - dsimansk
-  - krsna-m
-  - psschwei
-  trademark-committee:
-  - mchmarny
-  - smoser-ibm
-  - xtreme-sameer-vohra
+  - evankanderson
+  - matzew
+  ux-approvers:
+  - prajjwalyd
   ux-wg-leads:
+  - Leo6Leo
   - cali0707
-  - leo6leo
-  - mmejia02
-  - zainabhusain227
   ux-writers:
+  - Leo6Leo
   - cali0707
-  - leo6leo
-  - mmejia02
-  - zainabhusain227
+  - prajjwalyd
